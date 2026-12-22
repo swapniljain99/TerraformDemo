@@ -30,8 +30,8 @@ jobs:
 
     # Terraform's AWS provider reads these automatically
     env:
-      AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
-      AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+      AWS_ACCESS_KEY_ID: ${{ secrets.AWS_TERRAFORMDEMO_KEY }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_TERRAFORMDEMO_USERNAME }}
       AWS_REGION: eu-west-2 # Change to your AWS region
       TF_IN_AUTOMATION: "true"
 
